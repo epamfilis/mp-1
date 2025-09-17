@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects | Elias' Resume</title>
+        <link rel="stylesheet" href="proj.css" type="text/css">
+    </head>
+    <body>
+        <div id="page-wrapper">
+            <header>
+                <h1>Elias' Resume</h1>
+                <p id="pMainHead">An online resume showcasing Elias' accomplishments.</p>
+            </header>
+            <div id="container">
+                <nav>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../education/education.html">Education</a></li>
+                        <li><a href="../achievements/achievements.html">Achievements</a></li>
+                        <li><a href="../exp/exp.html">Experience</a></li>
+                        <li><a href="../extra/extra.html">Extracurriculars</a></li>
+                        <li><a href="../proj/projects.html">Projects</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <h2 id="mainTitle">Projects</h2>
+                    <h3 class="listHeaders">Network Dashboard &#10070; Spring 2025</h3>
+                    <ul class="listDescriptions">
+                        <li>Built a custom network dashboard intended for personal use.</li>
+                    </ul>
+                    <h3 class="listHeaders">Healthcare App &#10070; Fall 2025</h3>
+                    <ul class="listDescriptions">
+                        <li>Built an app that helps people find doctors near them.</li>
+                    </ul>
+
+                    <div id="calc">
+                        <h3 id="calcTitle">Online Calculator</h3>
+                        <div id="inputContainer">
+                            <label for="one">Give me a number:</label><input id="one">
+                            <label for="two">Give me a number:</label><input id="two">
+                        </div>
+                        <div id="buttonContainer">
+                            <button onclick="doAdd()">+</button>
+                            <button onclick="doSubtract()">-</button>
+                            <button onclick="doMultiply()">*</button>
+                            <button onclick="doDivide()">/</button>
+                            <button onclick="doExp()">**</button>
+                            <button onclick="doClear()" id="clear">Clear</button>
+                        </div>
+                        <div id="outputContainer">
+                            <h2 id="output"></h2>
+                        </div>
+                    </div>
+                </main>
+            </div>
+            <footer>
+                <p>All rights reserved by Elias Pamfilis <a href="../credits/credits.html">Credits</a> &#169;</p>
+            </footer>
+        </div>
+        <script src="proj.js"></script>
+    </body>
+</html>

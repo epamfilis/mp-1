@@ -1,0 +1,149 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Times", "Times New Roman", "serif";
+    font-size: calc(2px + 1.7vw);
+}
+
+
+
+img {
+    max-width: 35%;
+    max-height: 35%;
+}
+
+#pHome {
+    margin: 1%;
+    justify-content: left;
+    text-align: left;
+}
+
+h1 {
+    text-align: left;
+    margin-left: 1%;
+}
+
+#pMainHead {
+    text-align: left;
+    margin-left: 1%;
+}
+
+#page-wrapper{
+    width: 80vw;
+    margin: 0 auto;
+    text-align: center;
+}
+#container{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+img{
+    max-width: 100%;
+}
+main{
+    background-color: darkseagreen;
+    height: 100vh;
+    width: 70%;
+}
+
+header{
+    background-color: #BAC7BE;
+}
+
+
+nav{
+    background-color: #C2E1C2;
+    width: 30%;
+}
+nav ul {
+    padding-left: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0 auto;
+}
+nav a {
+    text-decoration: none;
+    font-size: calc(2px + 2vw);
+}
+nav li{
+    border: 3px solid black;
+    margin-top: 3%;
+    margin-bottom: 3%;
+    background-color: #EBF2FA;
+}
+footer{
+    background-color: #BAC7BE;
+    padding-top: 0.06vw;
+}
+
+#mainTitle {
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+/*For List-Based Stuff*/
+.listDescriptions {
+    margin-top: 1%;
+    margin-left: 1%;
+    list-style: none;
+    text-align: left;
+    padding-right: 8%;
+}
+.listHeaders {
+    margin-top: 4%;
+    margin-left: 5%;
+    text-align: left;
+}
+
+h3 {
+    margin-right: 8%;
+}
+
+#contactContainer {
+    margin-top: 10%;
+}
+
+
+
+
+/*Bellow this line is my mobile design*/
+@media screen and (max-width: 1000px) {
+    html {
+        font-size: calc(5px + 2.5vw);
+    }
+
+    #container{
+        flex-direction: column;
+    }
+    main{
+        width: 100%;
+    }
+    nav{
+        width: 100%;
+    }
+    nav ul {
+        width: 100%;
+        margin-left: 0;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-evenly;
+
+    }
+    nav li {
+        padding: 0.525%;
+    }
+    h1 {
+        text-align: center;
+        margin-left: 1%;
+    }
+    #pMainHead {
+        text-align: center;
+        margin-left: 1%;
+    }
+}
